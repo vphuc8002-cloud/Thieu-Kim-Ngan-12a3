@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu Bản Thân</title>
+    <!-- Tải Tailwind CSS để hỗ trợ styling và responsive cơ bản -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* Thiết lập màu chủ đạo và font */
+        :root {
+            --primary-color: #FF69B4; /* Deep Pink */
+            --secondary-color: #FFC0CB; /* Light Pink */
+            --background-color: #FFF0F5; /* Lavender Blush */
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+        /* Định dạng chung cho các Section */
+        section {
+            padding: 60px 0;
+        }
+
+        /* Hiệu ứng nổi bật cho các khối nội dung */
+        .content-card {
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(255, 105, 180, 0.3);
+        }
+
+        /* Tiêu đề phần */
+        .section-title {
+            color: var(--primary-color);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            font-weight: 800;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 3px;
+            background-color: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        /* Footer links */
+        .footer-link {
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: white !important;
+            text-decoration: underline;
+        }
+
+        /* Tinh chỉnh Responsive để hiển thị tốt trên máy tính */
+        /* Trên màn hình lớn, khối sản phẩm sẽ nằm ngang */
+        @media (min-width: 768px) {
+            .products-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        /* Trên màn hình nhỏ, khối sản phẩm sẽ xếp dọc */
+        @media (max-width: 767px) {
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+<body class="selection:bg-pink-100 selection:text-pink-900">
+
+    <!-- 1. Trang chủ (Header) - Ảnh đại diện và Khẩu hiệu -->
+    <header id="trang-chu" class="bg-[color:var(--primary-color)] text-white py-20 shadow-xl">
+        <div class="max-w-4xl mx-auto text-center">
+            <!-- Ảnh đại diện (Dùng placeholder URL) -->
+            <img src="z7289729586112_71c6033a108ecf03a2d135c8e593cc28.jpg" 
+                 alt="Ảnh đại diện" 
+                 class="w-44 h-44 rounded-full mx-auto mb-6 object-cover border-8 border-white shadow-lg"
+                 onerror="this.onerror=null;this.src='https://placehold.co/180x180/FFC0CB/FF69B4?text=AVATAR'">
+
+            <h1 class="text-5xl font-extrabold mb-3">Thiều Kim Ngân</h1>
+            <p class="slogan text-xl italic opacity-90">
+                "Học, học nữa, và học mãi"
+            </p>
+        </div>
+    </header>
+
+    <!-- 2. Giới thiệu Bản thân (Sở thích: Nghe nhạc, Vẽ tranh | Ngành: Ngôn ngữ học) -->
+    <section id="gioi-thieu" class="py-16">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="section-title text-3xl mb-10 mx-auto">Giới Thiệu Bản Thân</h2>
+
+            <div class="content-card bg-white p-8 md:p-12 rounded-xl text-left">
+                <h3 class="text-2xl font-semibold text-pink-700 mb-4">✨ Ngành quan tâm: Ngôn ngữ học</h3>
+                <p class="mb-6 text-gray-700">
+                    Hiện em đang là học sinh lớp 12a3 tại trường THCS-THPT Minh HÒA. Em có niềm đam mê sâu sắc với "Ngôn ngữ học" và muốn khám phá cơ chế hoạt động của ngôn ngữ, từ cấu trúc ngữ pháp, từ nguyên học cho đến sự đa dạng của các phương ngữ trên thế giới. Đây là lĩnh vực giúp em hiểu rõ hơn về cách con người tư duy và giao tiếp.
+                </p>
+
+                <h3 class="text-2xl font-semibold text-pink-700 mb-4 mt-8">🎨 Sở Thích Cá Nhân</h3>
+                <ul class="space-y-4 text-gray-700">
+                    <li class="flex items-start">
+                        <span class="text-2xl mr-3 text-[color:var(--primary-color)]">🎧</span>
+                        <div>
+                            <strong class="font-semibold">Nghe nhạc:</strong> Âm nhạc là nguồn cảm hứng bất tận, giúp tôi thư giãn và cân bằng sau giờ học. Tôi yêu thích các thể loại Lofi, Indie và nhạc không lời.
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-2xl mr-3 text-[color:var(--primary-color)]">🖌️</span>
+                        <div>
+                            <strong class="font-semibold">Vẽ tranh:</strong> Vẽ tranh là cách em thể hiện những quan sát và cảm xúc mà ngôn ngữ khó diễn tả hết. Đó là sự kết hợp giữa logic (bố cục) và cảm xúc (màu sắc).
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Sản phẩm / Hoạt động -->
+    <section id="san-pham" class="py-16 bg-pink-50">
+    <div class="max-w-6xl mx-auto px-4">
+        <h2 class="section-title text-3xl mb-10 mx-auto"> 🛠 ️ Sản Phẩm / Hoạt Động Học tập</h2>
+
+        <div class="products-grid grid gap-8">
+
+            <div class="content-card bg-white p-6 rounded-xl border border-pink-200">
+                <div class="text-4xl mb-4 text-[color:var(--primary-color)]"> 🖼️ </div>
+                <h3 class="text-xl font-bold mb-2 text-pink-700">Tranh vẽ Trung Thu</h3>
+                <img src="z7289814219021_46f1ff115ca82f6fea1ad2c54b348821.jpg" 
+                alt="Ảnh bài tập nhóm"
+                class="w-full h-auto rounded-lg mb-4 object-cover border border-pink-100 shadow-md">
+            </div>
+
+            <div class="content-card bg-white p-6 rounded-xl border border-pink-200">
+                <div class="text-4xl mb-4 text-[color:var(--primary-color)]"> 🖼️ </div>
+                <h3 class="text-xl font-bold mb-2 text-pink-700">Bài tập nhóm</h3>
+                <img src="z7289814222688_3ab4b34ffe5f1d5ec0624cb3d6e43eb7.jpg"
+                    alt="Ảnh bài tập nhóm"
+                    class="w-full h-auto rounded-lg mb-4 object-cover border border-pink-100 shadow-md">
+            </div>
+
+            <div class="content-card bg-white p-6 rounded-xl border border-pink-200">
+                <div class="text-4xl mb-4 text-[color:var(--primary-color)]"> 🖼️ </div>
+                <h3 class="text-xl font-bold mb-2 text-pink-700">Tranh vẽ phong cảnh</h3>
+                <img src="z7289814246033_7f1a4813cdb26905af0857b5948d83b1.jpg"
+                    alt="Ảnh tranh phong cảnh"
+                    class="w-full h-auto rounded-lg mb-4 object-cover border border-pink-100 shadow-md">
+            </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - 5. Thông tin liên hệ và Mạng xã hội -->
+    <footer id="lien-he" class="bg-[color:var(--primary-color)] text-white py-10 mt-10">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-4">✉️ Liên Hệ</h2>
+            
+            <p class="mb-4 text-lg">
+                Email: 
+                <a href="mailto:emailcuaban@example.com" class="footer-link text-[color:var(--secondary-color)] font-medium">thieungan059@gmail.com</a>
+            </p>
+
+            <div class="social-links space-x-6 text-xl">
+                <a href="https://www.facebook.com/share/17qysuzoRi/" target="_blank" class="footer-link text-[color:var(--secondary-color)]">Facebook</a>
+            </div>
+            
+            <p class="mt-6 text-sm opacity-80">Được tạo bởi Thiều Kim Ngân</p>
+        </div>
+    </footer>
+
+</body>
+</html>
